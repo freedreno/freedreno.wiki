@@ -3,7 +3,7 @@ The adreno GPU traces it's lineage back to ATI's [Imageon](http://en.wikipedia.o
 
 Note that the basic packet format (described in this page) is same for a3xx and a2xx although all the registers and some of the packet types differ.
 
-The canonical register level reference is the [rnndb database](https://github.com/freedreno/envytools/tree/master/rnndb).  All known registers and bitfields for a2xx and a3xx (and display controller related blocks) are added there, and the register accessor headers used by kernel, gallium driver, etc, are generated from these xml files.  Various parsing tools (demsm for parsing kernel register access traces, and cffdump for parsing cmdstream traces) also use the rnndb database.
+The canonical register level reference is the [rnndb database](https://github.com/freedreno/envytools/tree/8a52842893407ab9e2e99213de5636accf4a5fff/rnndb).  All known registers and bitfields for a2xx and a3xx (and display controller related blocks) are added there, and the register accessor headers used by kernel, gallium driver, etc, are generated from these xml files.  Various parsing tools (demsm for parsing kernel register access traces, and cffdump for parsing cmdstream traces) also use the rnndb database.
 
 ## Command Processor (CP)
 This is the easiest part, as it is identical to radeon.  The CP is the block that reads a series of rendering commands from a ringbuffer (the PM4 command stream) and either sets some register values or triggers some rendering action.  It consists primarily of Type-0 (PKT0) and Type-3 (PKT3) commands
